@@ -32,11 +32,12 @@ function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Dashboard />} />
 
+          <Route path="/ferias" element={<Ferias />} />
+
           <Route element={<ProtectedRoute perfilNecessario="admin" />}>
             <Route path="/departamentos" element={<Departamentos />} />
             <Route path="/cargos" element={<Cargos />} />
             <Route path="/funcionarios" element={<Funcionarios />} />
-            <Route path="/ferias" element={<Ferias />} />
           </Route>
         </Route>
       </Route>

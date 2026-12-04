@@ -16,6 +16,8 @@ function Sidebar({ aberto, fechar }) {
   const navigate = useNavigate()
   const { perfil } = useAuth()
 
+  const administrador = perfil?.perfil === 'admin'
+
   async function sair() {
     const { error } = await supabase.auth.signOut()
 
@@ -29,11 +31,15 @@ function Sidebar({ aberto, fechar }) {
 
   const links = [
     { to: '/', label: 'Dashboard', icon: LayoutDashboard },
-    { to: '/departamentos', label: 'Departamentos', icon: Building2 },
-    { to: '/cargos', label: 'Cargos', icon: BriefcaseBusiness },
-    { to: '/funcionarios', label: 'Funcionários', icon: Users },
+    { to: '/departamentos', label: 'Departamentos', icon: Building2, admin: true },
+    { to: '/cargos', label: 'Cargos', icon: BriefcaseBusiness, admin: true },
+    { to: '/funcionarios', label: 'Funcionários', icon: Users, admin: true },
     { to: '/ferias', label: 'Férias', icon: CalendarDays },
   ]
+
+  const linksVisiveis = links.filter(
+    (link) => !link.admin || administrador
+  )
 
   return (
     <>
@@ -49,7 +55,9 @@ function Sidebar({ aberto, fechar }) {
         <div className="sidebar-header">
           <div>
             <h2>Gestão RH</h2>
-            <span>Área administrativa</span>
+            <span>
+              {administrador ? 'Área administrativa' : 'Área do colaborador'}
+            </span>
           </div>
 
           <button
@@ -62,7 +70,7 @@ function Sidebar({ aberto, fechar }) {
         </div>
 
         <nav className="sidebar-nav">
-          {links.map(({ to, label, icon: Icon }) => (
+          {linksVisiveis.map(({ to, label, icon: Icon }) => (
             <NavLink
               key={to}
               to={to}
@@ -96,4 +104,3 @@ function Sidebar({ aberto, fechar }) {
 }
 
 export default Sidebar
-    

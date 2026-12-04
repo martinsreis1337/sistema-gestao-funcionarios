@@ -1,0 +1,74 @@
+
+.acesso-negado-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #f4f6fa;
+}
+
+.acesso-negado-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 40px 32px;
+  background: #ffffff;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+}
+
+.acesso-negado-icone {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.acesso-negado-card h1 {
+  margin: 0 0 12px;
+  color: #172554;
+  font-size: 26px;
+}
+
+.acesso-negado-card p {
+  margin: 0 0 28px;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.acesso-negado-botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.acesso-negado-botao:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 480px) {
+  .acesso-negado-card {
+    padding: 32px 22px;
+  }
+
+  .acesso-negado-card h1 {
+    font-size: 23px;
+  }
+}

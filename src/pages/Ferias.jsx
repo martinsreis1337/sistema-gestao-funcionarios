@@ -175,7 +175,11 @@ function Ferias() {
       <div className="ferias-cabecalho">
         <div>
           <h2>Férias</h2>
-          <p>Consulte e gerencie os períodos de férias dos funcionários.</p>
+          <p>
+            {administrador
+              ? 'Consulte e gerencie os períodos de férias dos funcionários.'
+              : 'Consulte seus períodos de férias.'}
+          </p>
         </div>
 
         <div className="ferias-total">
@@ -301,8 +305,14 @@ function Ferias() {
       <div className="ferias-lista-painel">
         <div className="ferias-lista-titulo">
           <div>
-            <h3>Registros de férias</h3>
-            <p>Lista dos períodos de férias cadastrados no sistema.</p>
+            <h3>
+              {administrador ? 'Registros de férias' : 'Minhas férias'}
+            </h3>
+            <p>
+              {administrador
+                ? 'Lista dos períodos de férias cadastrados no sistema.'
+                : 'Confira os períodos de férias vinculados ao seu cadastro.'}
+            </p>
           </div>
         </div>
 
@@ -312,7 +322,11 @@ function Ferias() {
           <div className="ferias-vazio">
             <CalendarClock size={32} />
             <strong>Nenhum registro de férias encontrado</strong>
-            <span>Os registros cadastrados aparecerão aqui.</span>
+            <span>
+              {administrador
+                ? 'Os registros cadastrados aparecerão aqui.'
+                : 'Quando houver períodos de férias vinculados ao seu cadastro, eles aparecerão aqui.'}
+            </span>
           </div>
         ) : (
           <div className="ferias-tabela-container">

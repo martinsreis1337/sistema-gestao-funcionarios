@@ -1,0 +1,13 @@
+**ENTREGA DO PROJETO**
+
+**Aluno:** Lucas Martins  
+**Projeto:** Sistema de Gerenciamento de Funcionários e Departamentos
+
+**Repositório GitHub:**  
+https://github.com/martinsreis1337/sistema-gestao-funcionarios
+
+**Sistema publicado:**  
+https://sistema-gestao-funcionarios-p4qodehac-martinsreis.vercel.app
+
+**Vídeo de apresentação (YouTube):**  
+Pendente de gravação.

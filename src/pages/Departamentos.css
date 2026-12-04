@@ -1,0 +1,320 @@
+
+.pagina-departamentos {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.departamentos-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.departamentos-cabecalho h2 {
+  margin: 0 0 6px;
+  color: #1e293b;
+  font-size: 24px;
+}
+
+.departamentos-cabecalho p,
+.departamentos-painel-titulo p,
+.departamentos-lista-titulo p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.departamentos-total {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 15px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 9px;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.departamentos-total svg {
+  color: #6366f1;
+}
+
+.departamentos-painel,
+.departamentos-lista-painel {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+}
+
+.departamentos-painel-titulo,
+.departamentos-lista-titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.departamentos-painel-titulo h3,
+.departamentos-lista-titulo h3 {
+  margin: 0 0 6px;
+  color: #1e293b;
+  font-size: 16px;
+}
+
+.departamentos-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.departamentos-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.departamentos-campo label {
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.departamentos-campo input {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+  border: 1px solid #dce1e9;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 13px;
+  outline: none;
+}
+
+.departamentos-campo input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.10);
+}
+
+.departamentos-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 18px;
+  color: #475569;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.departamentos-checkbox input {
+  accent-color: #6366f1;
+  width: 16px;
+  height: 16px;
+}
+
+.departamentos-form-acoes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.departamentos-botao-principal,
+.departamentos-botao-secundario {
+  min-height: 41px;
+  padding: 0 16px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.departamentos-botao-principal {
+  border: none;
+  background: #4f46e5;
+  color: #ffffff;
+}
+
+.departamentos-botao-principal:hover {
+  background: #4338ca;
+}
+
+.departamentos-botao-principal:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.departamentos-botao-secundario {
+  border: 1px solid #dce1e9;
+  background: #ffffff;
+  color: #475569;
+}
+
+.departamentos-botao-secundario:hover {
+  background: #f8fafc;
+}
+
+.departamentos-cancelar-icone {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 7px;
+  background: #f1f5f9;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.departamentos-mensagem {
+  padding: 13px 16px;
+  border: 1px solid #dce1e9;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #475569;
+  font-size: 13px;
+}
+
+.departamentos-tabela-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.departamentos-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.departamentos-tabela th {
+  padding: 13px 15px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.departamentos-tabela td {
+  padding: 15px;
+  border-bottom: 1px solid #edf0f4;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.departamentos-tabela tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.departamentos-nome {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #334155;
+}
+
+.departamentos-nome strong {
+  font-size: 13px;
+}
+
+.departamentos-icone {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2ff;
+  border-radius: 8px;
+  color: #6366f1;
+  flex-shrink: 0;
+}
+
+.departamentos-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.departamentos-status.ativo {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.departamentos-status.inativo {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.departamentos-acoes {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.departamentos-acoes button {
+  width: 33px;
+  height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.departamentos-acoes button:hover {
+  background: #f1f5f9;
+  color: #4f46e5;
+}
+
+.departamentos-vazio {
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.departamentos-vazio strong {
+  color: #475569;
+}
+
+@media (max-width: 700px) {
+  .departamentos-cabecalho {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .departamentos-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .departamentos-painel,
+  .departamentos-lista-painel {
+    padding: 17px;
+  }
+
+  .departamentos-tabela {
+    min-width: 580px;
+  }
+}

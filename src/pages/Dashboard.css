@@ -1,0 +1,184 @@
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.dashboard-boas-vindas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.dashboard-etiqueta {
+  display: inline-block;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.dashboard-boas-vindas h2 {
+  margin: 0 0 8px;
+  color: #172033;
+  font-size: 27px;
+}
+
+.dashboard-boas-vindas p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+}
+
+.dashboard-data {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: right;
+  color: #718096;
+  font-size: 13px;
+}
+
+.dashboard-data strong {
+  color: #334155;
+  font-size: 14px;
+}
+
+.dashboard-titulo h3 {
+  margin: 0 0 6px;
+  color: #172033;
+  font-size: 19px;
+}
+
+.dashboard-titulo p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+}
+
+.dashboard-indicadores {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.dashboard-card {
+  min-width: 0;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+}
+
+.dashboard-card-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dashboard-card-topo span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.dashboard-icone {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #eff6ff;
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.dashboard-valor {
+  color: #172033;
+  font-size: 25px;
+  overflow-wrap: anywhere;
+  text-transform: capitalize;
+}
+
+.dashboard-card small {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.dashboard-mensagem {
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  color: #64748b;
+}
+
+.dashboard-informacao {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  border-radius: 12px;
+}
+
+.dashboard-informacao-icone {
+  color: #2563eb;
+}
+
+.dashboard-informacao strong {
+  color: #334155;
+  font-size: 14px;
+}
+
+.dashboard-informacao p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1000px) {
+  .dashboard-indicadores {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-boas-vindas {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+  }
+
+  .dashboard-boas-vindas h2 {
+    font-size: 22px;
+  }
+
+  .dashboard-data {
+    text-align: left;
+  }
+
+  .dashboard-indicadores {
+    grid-template-columns: 1fr;
+  }
+}

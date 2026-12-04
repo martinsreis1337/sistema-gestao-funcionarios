@@ -1,0 +1,321 @@
+
+.pagina-funcionarios {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.funcionarios-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.funcionarios-cabecalho h2 {
+  margin: 0 0 6px;
+  color: #1e293b;
+  font-size: 24px;
+}
+
+.funcionarios-cabecalho p,
+.funcionarios-painel-titulo p,
+.funcionarios-lista-titulo p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.funcionarios-total {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 15px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 9px;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.funcionarios-total svg {
+  color: #6366f1;
+}
+
+.funcionarios-painel,
+.funcionarios-lista-painel {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+}
+
+.funcionarios-painel-titulo,
+.funcionarios-lista-titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.funcionarios-painel-titulo h3,
+.funcionarios-lista-titulo h3 {
+  margin: 0 0 6px;
+  color: #1e293b;
+  font-size: 16px;
+}
+
+.funcionarios-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.funcionarios-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.funcionarios-campo label {
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.funcionarios-campo input,
+.funcionarios-campo select {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+  border: 1px solid #dce1e9;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 13px;
+  outline: none;
+}
+
+.funcionarios-campo input:focus,
+.funcionarios-campo select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.10);
+}
+
+.funcionarios-form-acoes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.funcionarios-botao-principal,
+.funcionarios-botao-secundario {
+  min-height: 41px;
+  padding: 0 16px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.funcionarios-botao-principal {
+  border: none;
+  background: #4f46e5;
+  color: #ffffff;
+}
+
+.funcionarios-botao-principal:hover {
+  background: #4338ca;
+}
+
+.funcionarios-botao-principal:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.funcionarios-botao-secundario {
+  border: 1px solid #dce1e9;
+  background: #ffffff;
+  color: #475569;
+}
+
+.funcionarios-botao-secundario:hover {
+  background: #f8fafc;
+}
+
+.funcionarios-cancelar-icone {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 7px;
+  background: #f1f5f9;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.funcionarios-mensagem {
+  padding: 13px 16px;
+  border: 1px solid #dce1e9;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #475569;
+  font-size: 13px;
+}
+
+.funcionarios-tabela-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.funcionarios-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.funcionarios-tabela th {
+  padding: 13px 15px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+}
+
+.funcionarios-tabela td {
+  padding: 15px;
+  border-bottom: 1px solid #edf0f4;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.funcionarios-tabela tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.funcionarios-nome {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #334155;
+  min-width: 180px;
+}
+
+.funcionarios-nome strong {
+  display: block;
+  font-size: 13px;
+}
+
+.funcionarios-email {
+  display: block;
+  margin-top: 4px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.funcionarios-icone {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2ff;
+  border-radius: 8px;
+  color: #6366f1;
+  flex-shrink: 0;
+}
+
+.funcionarios-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.funcionarios-status.ativo {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.funcionarios-status.inativo {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.funcionarios-status.afastado {
+  background: #fef3c7;
+  color: #a16207;
+}
+
+.funcionarios-acoes {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.funcionarios-acoes button {
+  width: 33px;
+  height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.funcionarios-acoes button:hover {
+  background: #f1f5f9;
+  color: #4f46e5;
+}
+
+.funcionarios-vazio {
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.funcionarios-vazio strong {
+  color: #475569;
+}
+
+@media (max-width: 700px) {
+  .funcionarios-cabecalho {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .funcionarios-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .funcionarios-painel,
+  .funcionarios-lista-painel {
+    padding: 17px;
+  }
+
+  .funcionarios-tabela {
+    min-width: 850px;
+  }
+}
